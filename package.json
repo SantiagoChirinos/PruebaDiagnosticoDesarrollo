@@ -2,8 +2,8 @@
   "name": "pruebadiagnosticoresolucion",
   "version": "1.0.0",
   "description": "",
-  "license": "ISC",
-  "author": "",
+  "license": "MIT",
+  "author": "Santiago Chirinos",
   "type": "commonjs",
   "main": "dist/index.js",
   "scripts": {
